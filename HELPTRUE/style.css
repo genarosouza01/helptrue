@@ -1,0 +1,65 @@
+body{
+    background: linear-gradient(to right, rgb(34,34,34), rgb(168,168,168));
+    font-family: Arial;
+}
+
+.acoes {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    margin: 60px auto;
+    margin-left: 140px;
+}
+
+.acoes a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login{
+    padding: 40px;
+    border-radius: 20px;
+    height: 400px;
+    width: 600px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.login h1{
+    color: white;
+    font-size: 50px;
+    margin: 10px auto;
+}
+
+.login p{
+    color: white;
+    margin: 30px auto;
+    font-size: 20px;
+}
+
+.login input{
+    padding: 20px;
+    border-radius: 50px;
+    border: 1px solid black;
+    margin: 50px auto;
+    width: 60%;
+    display: block;
+    }
+
+.container{
+    color: rgb(255, 254, 254);
+    display: inline-block;
+    margin-top: -10px;
+    margin-bottom: 50px;
+    cursor: pointer;}
+
+.button input{
+    padding: 15px;
+    border-radius: 50px;
+    width: 140px;
+    margin: -40px auto;
+    display: block;
+    cursor: pointer;
+}

@@ -1,0 +1,13 @@
+body{
+    background: linear-gradient(to right, rgb(34,34,34), rgb(168,168,168));
+    font-family: Arial;
+}
+
+.page2{
+    padding: 40px;
+    border-radius: 20px;
+    height: 10px;
+    width: 400px;
+    margin: 250px auto;
+    text-align: center;
+}

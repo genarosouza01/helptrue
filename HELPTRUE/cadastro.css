@@ -1,0 +1,39 @@
+body{
+    background: linear-gradient(to right, rgb(34,34,34), rgb(168,168,168));
+    font-family: Arial;
+}
+
+.cadastro {
+    padding: 40px;
+    border-radius: 20px;
+    height: 400px;
+    width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
+.cadastro h1{
+    color: white;
+    font-size: 50px;
+    margin: 10px auto;
+}   
+.cadastro p{
+    color: white;
+    margin: 30px auto;
+    font-size: 20px;
+}
+.cadastro input{
+    padding: 20px;
+    border-radius: 50px;
+    border: 1px solid black;
+    margin: 20px auto;
+    width: 60%;
+    display: block;
+    }
+.button input{
+    padding: 15px;
+    border-radius: 50px;
+    width: 140px;
+    margin: 90px auto;
+    display: block;
+    cursor: pointer;
+}
